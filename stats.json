@@ -1,0 +1,44 @@
+{
+ "repo": "19000-chile-apis-for-agents-by-agentpopulation",
+ "title": "Chile API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 19906,
+ "unique_urls": 19906,
+ "services": 136,
+ "formats": {
+  "json": 19903,
+  "xml": 2,
+  "gbfs": 1
+ },
+ "categories": {
+  "Government & Open Data": 10673,
+  "Navigation & Geo/Maps": 8760,
+  "Aviation": 267,
+  "Hazards": 81,
+  "Health": 42,
+  "Science": 38,
+  "Statistics & Economy": 15,
+  "Transport & Mobility": 14,
+  "Environment": 10,
+  "Weather & Climate": 4,
+  "Energy": 2
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `CL` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Chile_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 19906
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
